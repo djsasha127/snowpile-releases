@@ -3,13 +3,13 @@
   <channel>
     <title>Snowpile</title>
     <item>
-      <title>Snowpile 1.0.112</title>
-      <pubDate>Sun, 29 Nov 2026 10:04:46 +1100</pubDate>
-      <sparkle:version>149</sparkle:version>
-      <sparkle:shortVersionString>1.0.112</sparkle:shortVersionString>
+      <title>Snowpile 1.0.113</title>
+      <pubDate>Mon, 30 Nov 2026 14:42:18 +1100</pubDate>
+      <sparkle:version>151</sparkle:version>
+      <sparkle:shortVersionString>1.0.113</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[Мелкие исправления и улучшения стабильности.]]></description>
-      <enclosure url="https://github.com/djsasha127/snowpile-releases/releases/download/v1.0.112-149/Snowpile.zip" length="31351582" type="application/octet-stream" sparkle:edSignature="oErKDkku/q8hiFgfkT2nVfr9vGdMnqMj4c8nzzbjYenXV9VIOWyrNICA6YAUHpkO4a1pqwcPPjsqGA0ahar1BQ=="/>
+      <enclosure url="https://github.com/djsasha127/snowpile-releases/releases/download/v1.0.113-151/Snowpile.zip" length="31353051" type="application/octet-stream" sparkle:edSignature="NzBB9hKZKJpBpWGhWy+QC17oPZFdjnG5Xe6YkvqzT78nrvlBGBZQbdmhKbu8879UM48LPxWMw9FWSBFf4kdxCw=="/>
     </item>
   </channel>
 </rss>
