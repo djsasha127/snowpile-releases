@@ -3,13 +3,20 @@
   <channel>
     <title>Snowpile</title>
     <item>
-      <title>Snowpile 1.0.124</title>
-      <pubDate>Fri, 04 Dec 2026 00:52:44 +1100</pubDate>
-      <sparkle:version>196</sparkle:version>
-      <sparkle:shortVersionString>1.0.124</sparkle:shortVersionString>
+      <title>Snowpile 2.0.0</title>
+      <pubDate>Fri, 04 Dec 2026 00:57:36 +1100</pubDate>
+      <sparkle:version>237</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Мелкие исправления и улучшения стабильности.]]></description>
-      <enclosure url="https://github.com/djsasha127/snowpile-releases/releases/download/v1.0.124-196/Snowpile.zip" length="32307253" type="application/octet-stream" sparkle:edSignature="+3LH+GWC3NrRpN/29XfvSohiD38Xttb0c3nFgj/EsGJq1cwLMhkC1dw5IsNiw3qLuNjlQnehU5Dp6MR8ppwnCA=="/>
+      <description><![CDATA[<p><b>Seasonlet 2.0</b> - самое большое обновление с первой версии.</p>
+<ul>
+<li>Коты и снег выглядят по-новому. Как именно - увидите сразу после обновления.</li>
+<li>Коты живут в ритме дня: когда-то бодрые, когда-то сонные.</li>
+<li>Снег можно выключить и оставить одних котов.</li>
+<li>К праздникам на экране появится кое-что новое.</li>
+<li>Много исправлений и улучшений стабильности.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/djsasha127/snowpile-releases/releases/download/v2.0.0-237/Snowpile.zip" length="32308563" type="application/octet-stream" sparkle:edSignature="yZRxCh03W30j32o2DMVvZTCKnHYUCHBEzgIk5Umz3WPiRHUTXP1h3ivv2CTgW7YtnBg8114KaWJBw+mXJFBoBg=="/>
     </item>
   </channel>
 </rss>
