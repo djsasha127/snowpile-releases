@@ -3,13 +3,13 @@
   <channel>
     <title>Snowpile</title>
     <item>
-      <title>Snowpile 2.0.1</title>
-      <pubDate>Fri, 04 Dec 2026 19:24:26 +1100</pubDate>
-      <sparkle:version>239</sparkle:version>
-      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+      <title>Snowpile 2.0.2</title>
+      <pubDate>Sat, 05 Dec 2026 23:10:38 +1100</pubDate>
+      <sparkle:version>242</sparkle:version>
+      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Исправлено падение приложения при клике по коту и при переносе кота.]]></description>
-      <enclosure url="https://github.com/djsasha127/snowpile-releases/releases/download/v2.0.1-239/Snowpile.zip" length="32310485" type="application/octet-stream" sparkle:edSignature="1+0a4D3P/PRloYP+2rOjTn1BAJ5/UDD4bN2ubHSGeY3fqTS5cqVvJ0SQrR36YKNwiTkegt5IxqyHH6iOw+7pBg=="/>
+      <description><![CDATA[Снег, оставшийся за краем окна под строкой меню, теперь смахивается курсором и убирается снегоуборщиком. Коты, сбившиеся в кучу погреться, больше не ложатся на коробку.]]></description>
+      <enclosure url="https://github.com/djsasha127/snowpile-releases/releases/download/v2.0.2-242/Snowpile.zip" length="32320644" type="application/octet-stream" sparkle:edSignature="0NbEMYKsj15mdsGKASqJyFbscOj/Avrr+s2T3dvsCROuBy29PanU8pZxqFohWeERcKYgv2uTFFbNoQTKF1QEAw=="/>
     </item>
   </channel>
 </rss>
